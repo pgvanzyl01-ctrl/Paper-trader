@@ -6,7 +6,7 @@
  "halted": false,
  "halt_reason": "",
  "last_rebalance": "2026-12-01",
- "last_run": "2026-12-06",
+ "last_run": "2026-12-07",
  "equity_history": [
   {
    "date": "2026-10-27",
@@ -207,13 +207,15 @@
    "date": "2026-12-06",
    "equity": 10000.0,
    "btc": 43078.06
+  },
+  {
+   "date": "2026-12-07",
+   "equity": 10000.0,
+   "btc": 46428.61
   }
  ],
  "trades": [],
  "log": [
-  "2026-11-15 06:20Z  No rebalance due. Holding.",
-  "2026-11-16 06:19Z  Data source: binance, 28 coins",
-  "2026-11-16 06:19Z  No rebalance due. Holding.",
   "2026-11-17 07:49Z  binance unavailable (ExchangeNotAvailable)",
   "2026-11-17 07:49Z  Data source: binanceus, 20 coins",
   "2026-11-17 07:49Z  Rebalanced. Holding: cash (BTC trend is down or nothing is rising)",
@@ -270,7 +272,10 @@
   "2026-12-05 07:36Z  No rebalance due. Holding.",
   "2026-12-06 07:23Z  binance unavailable (ExchangeNotAvailable)",
   "2026-12-06 07:23Z  Data source: binanceus, 21 coins",
-  "2026-12-06 07:23Z  No rebalance due. Holding."
+  "2026-12-06 07:23Z  No rebalance due. Holding.",
+  "2026-12-07 07:57Z  binance unavailable (ExchangeNotAvailable)",
+  "2026-12-07 07:57Z  Data source: binanceus, 21 coins",
+  "2026-12-07 07:57Z  No rebalance due. Holding."
  ],
  "last_info": {
   "regime_ok": false,
