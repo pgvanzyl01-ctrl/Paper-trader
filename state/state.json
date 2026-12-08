@@ -5,8 +5,8 @@
  "peak_equity": 10000.0,
  "halted": false,
  "halt_reason": "",
- "last_rebalance": "2026-12-01",
- "last_run": "2026-12-07",
+ "last_rebalance": "2026-12-08",
+ "last_run": "2026-12-08",
  "equity_history": [
   {
    "date": "2026-10-27",
@@ -212,13 +212,15 @@
    "date": "2026-12-07",
    "equity": 10000.0,
    "btc": 46428.61
+  },
+  {
+   "date": "2026-12-08",
+   "equity": 10000.0,
+   "btc": 47428.5
   }
  ],
  "trades": [],
  "log": [
-  "2026-11-17 07:49Z  binance unavailable (ExchangeNotAvailable)",
-  "2026-11-17 07:49Z  Data source: binanceus, 20 coins",
-  "2026-11-17 07:49Z  Rebalanced. Holding: cash (BTC trend is down or nothing is rising)",
   "2026-11-18 07:19Z  binance unavailable (ExchangeNotAvailable)",
   "2026-11-18 07:19Z  Data source: binanceus, 20 coins",
   "2026-11-18 07:19Z  No rebalance due. Holding.",
@@ -275,50 +277,53 @@
   "2026-12-06 07:23Z  No rebalance due. Holding.",
   "2026-12-07 07:57Z  binance unavailable (ExchangeNotAvailable)",
   "2026-12-07 07:57Z  Data source: binanceus, 21 coins",
-  "2026-12-07 07:57Z  No rebalance due. Holding."
+  "2026-12-07 07:57Z  No rebalance due. Holding.",
+  "2026-12-08 10:52Z  binance unavailable (ExchangeNotAvailable)",
+  "2026-12-08 10:52Z  Data source: binanceus, 20 coins",
+  "2026-12-08 10:52Z  Rebalanced. Holding: cash (BTC trend is down or nothing is rising)"
  ],
  "last_info": {
   "regime_ok": false,
   "ranking": [
    [
-    "LINK/USDT",
-    -0.1711
-   ],
-   [
-    "LTC/USDT",
-    -0.1833
+    "ALGO/USDT",
+    0.2051
    ],
    [
     "NEAR/USDT",
-    -0.1935
-   ],
-   [
-    "DOGE/USDT",
-    -0.2005
-   ],
-   [
-    "BNB/USDT",
-    -0.2055
-   ],
-   [
-    "SOL/USDT",
-    -0.2111
-   ],
-   [
-    "AVAX/USDT",
-    -0.2145
-   ],
-   [
-    "ADA/USDT",
-    -0.2185
-   ],
-   [
-    "BTC/USDT",
-    -0.224
+    -0.192
    ],
    [
     "BCH/USDT",
-    -0.2301
+    -0.2142
+   ],
+   [
+    "ADA/USDT",
+    -0.2704
+   ],
+   [
+    "XRP/USDT",
+    -0.2836
+   ],
+   [
+    "LINK/USDT",
+    -0.3032
+   ],
+   [
+    "DOGE/USDT",
+    -0.3059
+   ],
+   [
+    "LTC/USDT",
+    -0.3168
+   ],
+   [
+    "SOL/USDT",
+    -0.3178
+   ],
+   [
+    "ETH/USDT",
+    -0.3242
    ]
   ],
   "targets": []
