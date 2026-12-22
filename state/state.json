@@ -5,8 +5,8 @@
  "peak_equity": 10000.0,
  "halted": false,
  "halt_reason": "",
- "last_rebalance": "2026-12-15",
- "last_run": "2026-12-21",
+ "last_rebalance": "2026-12-22",
+ "last_run": "2026-12-22",
  "equity_history": [
   {
    "date": "2026-10-27",
@@ -282,13 +282,15 @@
    "date": "2026-12-21",
    "equity": 10000.0,
    "btc": 46442.87
+  },
+  {
+   "date": "2026-12-22",
+   "equity": 10000.0,
+   "btc": 45047.28
   }
  ],
  "trades": [],
  "log": [
-  "2026-12-01 15:58Z  binance unavailable (ExchangeNotAvailable)",
-  "2026-12-01 15:58Z  Data source: binanceus, 21 coins",
-  "2026-12-01 15:58Z  Rebalanced. Holding: cash (BTC trend is down or nothing is rising)",
   "2026-12-02 21:36Z  binance unavailable (ExchangeNotAvailable)",
   "2026-12-02 21:36Z  Data source: binanceus, 20 coins",
   "2026-12-02 21:36Z  No rebalance due. Holding.",
@@ -345,50 +347,53 @@
   "2026-12-20 04:51Z  No rebalance due. Holding.",
   "2026-12-21 05:27Z  binance unavailable (ExchangeNotAvailable)",
   "2026-12-21 05:27Z  Data source: binanceus, 20 coins",
-  "2026-12-21 05:27Z  No rebalance due. Holding."
+  "2026-12-21 05:27Z  No rebalance due. Holding.",
+  "2026-12-22 06:38Z  binance unavailable (ExchangeNotAvailable)",
+  "2026-12-22 06:38Z  Data source: binanceus, 20 coins",
+  "2026-12-22 06:38Z  Rebalanced. Holding: cash (BTC trend is down or nothing is rising)"
  ],
  "last_info": {
   "regime_ok": false,
   "ranking": [
    [
     "ALGO/USDT",
-    0.1455
+    0.1854
    ],
    [
     "LTC/USDT",
-    -0.1103
+    0.0053
+   ],
+   [
+    "TRX/USDT",
+    -0.1072
    ],
    [
     "BCH/USDT",
-    -0.1305
+    -0.1179
    ],
    [
-    "AAVE/USDT",
-    -0.1743
-   ],
-   [
-    "SOL/USDT",
-    -0.2193
-   ],
-   [
-    "XRP/USDT",
-    -0.2196
-   ],
-   [
-    "DOGE/USDT",
-    -0.2236
-   ],
-   [
-    "ADA/USDT",
-    -0.2319
+    "UNI/USDT",
+    -0.1276
    ],
    [
     "ETH/USDT",
-    -0.2398
+    -0.1305
    ],
    [
     "LINK/USDT",
-    -0.2458
+    -0.1474
+   ],
+   [
+    "DOGE/USDT",
+    -0.1519
+   ],
+   [
+    "ADA/USDT",
+    -0.1521
+   ],
+   [
+    "AVAX/USDT",
+    -0.1595
    ]
   ],
   "targets": []
